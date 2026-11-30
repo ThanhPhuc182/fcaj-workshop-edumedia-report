@@ -6,6 +6,8 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
+**26/08/2026 – 02/09/2026**
+
 ### Mục tiêu Tuần 1:
 
 - Hoàn tất thủ tục gia nhập chương trình **First Cloud AI Journey (FCAJ) — AWS Vietnam**, nắm rõ nội quy thực tập và quy chuẩn báo cáo.

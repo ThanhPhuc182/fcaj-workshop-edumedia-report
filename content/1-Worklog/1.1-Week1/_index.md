@@ -6,6 +6,8 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
+**26/08/2026 – 02/09/2026**
+
 ### Week 1 Objectives:
 
 - Complete onboarding with **First Cloud AI Journey (FCAJ) — AWS Vietnam** and align on internship guidelines and reporting standards.
