@@ -16,7 +16,7 @@ pre: " <b> 6. </b> "
 | **Thời gian thực tập** | 26/08/2026 – 30/11/2026 |
 | **Dự án thực hiện** | **EduMedia AI** — Nền tảng lưu trữ bài giảng thông minh và tìm kiếm ngữ nghĩa trên AWS |
 | **Ngày nộp báo cáo** | 30/11/2026 |
-| **Người hướng dẫn (Mentor)** | `[Họ tên Mentor]` — `[Chức vụ Mentor]` |
+| **Người hướng dẫn (Mentor)** | `[Lữ Hoàn Thiện]` — `[Chức vụ Mentor]` |
 
 ---
 

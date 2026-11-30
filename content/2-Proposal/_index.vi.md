@@ -8,8 +8,8 @@ pre: " <b> 2. </b> "
 
 # EduMedia AI — Hệ thống Lưu trữ & Tra cứu Bài giảng Thông minh với AWS Serverless & GenAI
 
-**Sinh viên thực hiện:** Đỗ Trần Minh Phúc · Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM (HCMUS)  
-**Thời gian thực tập:** 17/08/2026 – 01/12/2026 · Công ty TNHH Amazon Web Services Vietnam (FCAJ Bootcamp)
+**Sinh viên thực hiện:** Nguyễn Thanh Phúc · Đại học Công nghệ Thông tin  
+**Thời gian thực tập:** 26/08/2026 – 30/11/2026 · Công ty TNHH Amazon Web Services Vietnam (FCAJ Bootcamp)
 
 ---
 

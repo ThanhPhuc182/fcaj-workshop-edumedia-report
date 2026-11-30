@@ -1,32 +1,32 @@
 ---
-title: "Nhật ký Tuần 11"
+title: "Week 11 Worklog"
 date: 2026-11-04
 weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-### Mục tiêu Tuần 11:
+### Week 11 Objectives:
 
-- Xây dựng bộ kiểm thử tự động **Pytest** (`tests/`) kết hợp **Moto** và `unittest.mock` đạt độ phủ mã nguồn ≥80% mà không cần kết nối tài khoản AWS thật.
-- Thiết lập hệ thống cảnh báo **Amazon CloudWatch Alarms** và các chỉ số giám sát vận hành.
+- Build a comprehensive **Pytest** test suite (`tests/`) with **Moto** and `unittest.mock` achieving ≥80% code coverage without live AWS credentials.
+- Configure **Amazon CloudWatch Alarms** and operational metrics for production observability.
 
-### Công việc thực hiện trong tuần:
+### Tasks Carried Out This Week:
 
-| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Ngày 1 | - Thiết lập Pytest fixtures và giả lập Moto cho S3, SQS, DynamoDB trong `tests/` <br> - Viết unit tests cho `apps/domain.py`, `apps/classify/` và `apps/search/` | 04/11/2026 | 04/11/2026 | [Pytest Documentation](https://docs.pytest.org/en/stable/) <br> [Moto — Mock AWS Services](https://docs.getmoto.org/en/latest/) |
-| Ngày 2 | - Viết integration tests cho các tuyến FastAPI (`TestClient`), cơ chế xác thực/rate-limiting và sinh S3 presigned URL | 05/11/2026 | 05/11/2026 | [FastAPI Testing](https://fastapi.tiangolo.com/tutorial/testing/) |
-| Ngày 3 | - Viết mock tests cho Rekognition, Transcribe, Bedrock (Titan & Nova), SQS batch handlers và bộ tổng hợp DynamoDB Stream trong `pipeline/` | 06/11/2026 | 06/11/2026 | [Python `unittest.mock`](https://docs.python.org/3/library/unittest.mock.html) |
-| Ngày 4 | - Chạy toàn bộ bộ kiểm thử (`pytest tests/ -v --cov=apps --cov=pipeline --cov-fail-under=80`) và bổ sung các trường hợp biên để đạt **143 bài test pass** | 09/11/2026 | 09/11/2026 | [Pytest-Cov Documentation](https://pytest-cov.readthedocs.io/en/latest/) |
-| Ngày 5 | - Khai báo **Amazon CloudWatch Alarms** trong `infra/template.yaml` giám sát tỷ lệ lỗi Lambda, số tin nhắn tồn đọng trong SQS DLQ và tình trạng throttling của DynamoDB/Lambda | 10/11/2026 | 10/11/2026 | [Amazon CloudWatch Alarms](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html) |
+| Day 1 | - Set up Pytest fixtures and Moto mocks for S3, SQS, and DynamoDB in `tests/` <br> - Write unit tests for `apps/domain.py`, `apps/classify/`, and `apps/search/` | 04/11/2026 | 04/11/2026 | [Pytest Documentation](https://docs.pytest.org/en/stable/) <br> [Moto — Mock AWS Services](https://docs.getmoto.org/en/latest/) |
+| Day 2 | - Write integration tests for FastAPI routes (`TestClient`), auth/rate-limiting guardrails, and S3 presigned URL generation | 05/11/2026 | 05/11/2026 | [FastAPI Testing](https://fastapi.tiangolo.com/tutorial/testing/) |
+| Day 3 | - Write mock tests for Rekognition, Transcribe, Bedrock (Titan & Nova), SQS batch handlers, and `pipeline/` DynamoDB Stream aggregator | 06/11/2026 | 06/11/2026 | [Python `unittest.mock`](https://docs.python.org/3/library/unittest.mock.html) |
+| Day 4 | - Run full suite (`pytest tests/ -v --cov=apps --cov=pipeline --cov-fail-under=80`) and expand edge-case coverage to reach **143 passing tests** | 09/11/2026 | 09/11/2026 | [Pytest-Cov Documentation](https://pytest-cov.readthedocs.io/en/latest/) |
+| Day 5 | - Declare **Amazon CloudWatch Alarms** in `infra/template.yaml` monitoring Lambda error rates, SQS DLQ visible messages, and DynamoDB/Lambda throttling | 10/11/2026 | 10/11/2026 | [Amazon CloudWatch Alarms](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html) |
 
-### Kết quả đạt được Tuần 11:
+### Week 11 Achievements:
 
-- Đạt **143/143 unit & integration tests vượt qua** hoàn toàn trên môi trường giả lập Moto/unittest mocks với độ phủ code >80% trên cả `apps/` và `pipeline/`.
-- Cấu hình sẵn sàng các cảnh báo tự động trên CloudWatch cho tỷ lệ lỗi, hàng đợi DLQ và giới hạn băng thông.
+- Achieved **143/143 passing unit & integration tests** running completely offline against Moto/unittest mocks with >80% coverage across `apps/` and `pipeline/`.
+- Configured automated CloudWatch Alarms for error rates, DLQ backlog, and throttling.
 
-### Tài liệu tham khảo:
+### References:
 
 - Pytest Documentation: <https://docs.pytest.org/en/stable/>
 - Moto AWS Mocking Library: <https://docs.getmoto.org/en/latest/>

@@ -8,8 +8,8 @@ pre: " <b> 2. </b> "
 
 # EduMedia AI — Smart Lecture Storage & Search Engine on AWS
 
-**Student:** Do Tran Minh Phuc · VNU-HCM University of Science (HCMUS)  
-**Internship Period:** 17/08/2026 – 01/12/2026 · Amazon Web Services Vietnam LLC (FCAJ Bootcamp)
+**Student:** Nguyen Thanh Phuc · University of Information Technology  
+**Internship Period:** 26/08/2026 – 30/11/2026 · Amazon Web Services Vietnam LLC (FCAJ Bootcamp)
 
 ---
 
