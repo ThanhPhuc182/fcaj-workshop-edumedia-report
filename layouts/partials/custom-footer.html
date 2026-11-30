@@ -1,0 +1,74 @@
+<script>
+  (function (i, s, o, g, r, a, m) {
+    i["GoogleAnalyticsObject"] = r;
+    ((i[r] =
+      i[r] ||
+      function () {
+        (i[r].q = i[r].q || []).push(arguments);
+      }),
+      (i[r].l = 1 * new Date()));
+    ((a = s.createElement(o)), (m = s.getElementsByTagName(o)[0]));
+    a.async = 1;
+    a.src = g;
+    m.parentNode.insertBefore(a, m);
+  })(
+    window,
+    document,
+    "script",
+    "https://www.google-analytics.com/analytics.js",
+    "ga",
+  );
+
+  ga("create", "UA-158079754-2", "auto");
+  ga("send", "pageview");
+</script>
+<script>
+  (function () {
+    var basePath = "{{ strings.TrimSuffix "/" (urls.Parse .Site.BaseURL).Path }}";
+    function toNavId(rawUrl) {
+      if (!rawUrl) return "";
+      try {
+        var path = rawUrl.indexOf("http") === 0 ? new URL(rawUrl).pathname : rawUrl;
+        if (basePath && path.indexOf(basePath) === 0) {
+          path = path.slice(basePath.length) || "/";
+        }
+        return path;
+      } catch (e) {
+        return rawUrl;
+      }
+    }
+
+    sessionStorage.setItem(toNavId(window.location.pathname), "1");
+
+    function markVisited() {
+      var visited = {};
+      for (var k in sessionStorage) {
+        if (sessionStorage.getItem(k) === "1") {
+          visited[toNavId(k)] = true;
+        }
+      }
+      var items = document.querySelectorAll("#sidebar [data-nav-id]");
+      for (var i = 0; i < items.length; i++) {
+        var id = items[i].getAttribute("data-nav-id");
+        if (id && visited[id]) {
+          items[i].classList.add("visited");
+        }
+      }
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", markVisited);
+    } else {
+      markVisited();
+    }
+
+    document.addEventListener("click", function (ev) {
+      var link = ev.target && ev.target.closest ? ev.target.closest("#sidebar [data-nav-id] > a") : null;
+      if (link && link.parentElement) {
+        var id = link.parentElement.getAttribute("data-nav-id");
+        if (id) sessionStorage.setItem(id, "1");
+      }
+    });
+  })();
+</script>
+
