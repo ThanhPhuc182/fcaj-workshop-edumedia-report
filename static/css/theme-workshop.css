@@ -234,13 +234,11 @@ pre code {
   line-height: 1.6 !important;
 }
 
-:not(pre) > code {
-  background: #f1f5f9 !important;
-  border: 1px solid #cbd5e1 !important;
-  color: #1e293b !important;
-  border-radius: 4px !important;
-  padding: 2px 6px !important;
-  font-size: 0.9em !important;
+code:not(pre code) {
+  background: transparent;
+  border: 0;
+  color: inherit;
+  padding: 0;
 }
 
 div.notices.info p {
