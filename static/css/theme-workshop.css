@@ -258,6 +258,12 @@ div.notices.warning p {
 }
 
 /* ==================== ENHANCED IMAGE DISPLAY ==================== */
+.event-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  gap: 1rem;
+}
+
 #body-inner p img,
 #body-inner img:not(.inline) {
   width: 100% !important;

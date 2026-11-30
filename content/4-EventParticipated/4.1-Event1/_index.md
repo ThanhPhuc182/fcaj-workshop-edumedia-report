@@ -109,3 +109,15 @@ Attending the **FCJ Buildathon Kick-off** with AWS and CMC Global was a practica
   </div>
 </div>
 {{< /rawhtml >}}
+
+## 6. Event Photos
+
+<div class="event-photo-grid">
+
+![Selfie at the FCJ Buildathon Kick-off](/images/4-EventParticipated/4.1-Event1/attendance-selfie.jpg)
+
+![Speaker presenting to attendees](/images/4-EventParticipated/4.1-Event1/attendance-talk.jpg)
+
+![CMC Global Careers slide shown to attendees](/images/4-EventParticipated/4.1-Event1/attendance-careers.jpg)
+
+</div>

@@ -109,3 +109,15 @@ Tham dự buổi **Kick-off FCJ Buildathon** cùng AWS và CMC Global là một 
   </div>
 </div>
 {{< /rawhtml >}}
+
+## 6. Ảnh tham gia sự kiện
+
+<div class="event-photo-grid">
+
+![Ảnh selfie tại buổi Kick-off FCJ Buildathon](/images/4-EventParticipated/4.1-Event1/attendance-selfie.jpg)
+
+![Diễn giả trình bày trước người tham dự](/images/4-EventParticipated/4.1-Event1/attendance-talk.jpg)
+
+![Slide giới thiệu CMC Global Careers tại sự kiện](/images/4-EventParticipated/4.1-Event1/attendance-careers.jpg)
+
+</div>
