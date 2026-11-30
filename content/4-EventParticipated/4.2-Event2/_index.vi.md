@@ -128,3 +128,7 @@ pre: " <b> 4.2. </b> "
 ## 6. Ảnh tham gia sự kiện
 
 ![Ảnh selfie tại sự kiện NextGen Builders](/images/4-EventParticipated/4.2-Event2/attendance-selfie.jpg)
+
+![Người tham dự tại sự kiện NextGen Builders](/images/4-EventParticipated/4.2-Event2/attendance-workshop-audience.png)
+
+![Phần chia sẻ về vai trò Forward Deployed Engineer](/images/4-EventParticipated/4.2-Event2/attendance-fde-talk.png)

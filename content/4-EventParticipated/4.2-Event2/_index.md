@@ -128,3 +128,7 @@ pre: " <b> 4.2. </b> "
 ## 6. Event Photos
 
 ![Selfie at the NextGen Builders event](/images/4-EventParticipated/4.2-Event2/attendance-selfie.jpg)
+
+![Attendees at the NextGen Builders event](/images/4-EventParticipated/4.2-Event2/attendance-workshop-audience.png)
+
+![Talk on the Forward Deployed Engineer role](/images/4-EventParticipated/4.2-Event2/attendance-fde-talk.png)
