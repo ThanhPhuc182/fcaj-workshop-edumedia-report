@@ -110,3 +110,15 @@ Speakers emphasized that enterprises and students do not strictly need AgentCore
   </div>
 </div>
 {{< /rawhtml >}}
+
+## 6. Event Photos
+
+<div class="event-photo-grid">
+
+![Selfie in the Event 3 audience](/images/4-EventParticipated/4.3-Event3/attendance-selfie.jpg)
+
+![Audience watching the From Prototype to Production presentation](/images/4-EventParticipated/4.3-Event3/attendance-prototype-to-production.jpg)
+
+![Event feedback slide with a QR code](/images/4-EventParticipated/4.3-Event3/attendance-feedback.jpg)
+
+</div>

@@ -104,3 +104,15 @@ Dưới sự dẫn dắt của **AWS**, chương trình **First Cloud AI Journey
   </div>
 </div>
 {{< /rawhtml >}}
+
+## 6. Ảnh tham gia sự kiện
+
+<div class="event-photo-grid">
+
+![Ảnh selfie tại AWS Student Community Day Việt Nam 2026](/images/4-EventParticipated/4.4-Event4/attendance-selfie.jpg)
+
+![Diễn giả trình bày về bảo vệ hệ thống theo nhiều lớp](/images/4-EventParticipated/4.4-Event4/attendance-layered-security.jpg)
+
+![Diễn giả trình bày chủ đề From Ideas to Experience](/images/4-EventParticipated/4.4-Event4/attendance-ideas-to-experience.jpg)
+
+</div>

@@ -104,3 +104,15 @@ Guided by **AWS**, the **First Cloud AI Journey (FCJ)** program, and industry sp
   </div>
 </div>
 {{< /rawhtml >}}
+
+## 6. Event Photos
+
+<div class="event-photo-grid">
+
+![Selfie at AWS Student Community Day Vietnam 2026](/images/4-EventParticipated/4.4-Event4/attendance-selfie.jpg)
+
+![Speaker presenting layered system security](/images/4-EventParticipated/4.4-Event4/attendance-layered-security.jpg)
+
+![Speaker presenting From Ideas to Experience](/images/4-EventParticipated/4.4-Event4/attendance-ideas-to-experience.jpg)
+
+</div>

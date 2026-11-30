@@ -110,3 +110,15 @@ Diễn giả khẳng định không nhất thiết phải phụ thuộc vào Age
   </div>
 </div>
 {{< /rawhtml >}}
+
+## 6. Ảnh tham gia sự kiện
+
+<div class="event-photo-grid">
+
+![Ảnh selfie tại hội trường Event 3](/images/4-EventParticipated/4.3-Event3/attendance-selfie.jpg)
+
+![Người tham dự theo dõi phần trình bày From Prototype to Production](/images/4-EventParticipated/4.3-Event3/attendance-prototype-to-production.jpg)
+
+![Slide góp ý sự kiện có mã QR](/images/4-EventParticipated/4.3-Event3/attendance-feedback.jpg)
+
+</div>

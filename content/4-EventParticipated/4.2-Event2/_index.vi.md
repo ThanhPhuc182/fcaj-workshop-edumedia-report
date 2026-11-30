@@ -124,3 +124,7 @@ pre: " <b> 4.2. </b> "
   </div>
 </div>
 {{< /rawhtml >}}
+
+## 6. Ảnh tham gia sự kiện
+
+![Ảnh selfie tại sự kiện NextGen Builders](/images/4-EventParticipated/4.2-Event2/attendance-selfie.jpg)
