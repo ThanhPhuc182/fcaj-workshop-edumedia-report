@@ -25,7 +25,7 @@ pre: " <b> 1.10. </b> "
 
 ### Week 10 Achievements:
 
-- Completed the responsive React 18 SPA (`gallery_web/`) running locally on port `5174` and in production via CloudFront.
+- Completed the responsive React 18 SPA (`gallery_web/`) running locally on port 5174 and in production via CloudFront.
 - Delivered seamless direct-to-S3 uploads and click-to-seek timestamp navigation for Vietnamese lecture recordings.
 
 ### References:

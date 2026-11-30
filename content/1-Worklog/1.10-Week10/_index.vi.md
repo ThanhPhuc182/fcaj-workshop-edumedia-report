@@ -25,7 +25,7 @@ pre: " <b> 1.10. </b> "
 
 ### Kết quả đạt được Tuần 10:
 
-- Hoàn thiện giao diện React 18 SPA (`gallery_web/`) chạy mượt mà ở môi trường cục bộ (`cổng 5174`) và trên production qua CloudFront.
+- Hoàn thiện giao diện React 18 SPA (`gallery_web/`) chạy mượt mà ở môi trường cục bộ (cổng 5174) và trên production qua CloudFront.
 - Mang lại trải nghiệm tải file trực tiếp lên S3 và tua nhanh bài giảng theo từng mốc thời gian tìm kiếm được.
 
 ### Tài liệu tham khảo:

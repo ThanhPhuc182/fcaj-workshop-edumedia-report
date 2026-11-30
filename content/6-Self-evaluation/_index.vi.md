@@ -10,13 +10,13 @@ pre: " <b> 6. </b> "
 
 | Hạng mục | Chi tiết |
 | :--- | :--- |
-| **Sinh viên thực hiện** | `Nguyễn Thanh Phúc` (`23521211` — `Trường Đại học Công nghệ Thông tin (UIT)`) |
+| **Sinh viên thực hiện** | Nguyễn Thanh Phúc (23521211 — Trường Đại học Công nghệ Thông tin (UIT)) |
 | **Đơn vị tiếp nhận** | Công ty TNHH Amazon Web Services Việt Nam |
 | **Chương trình** | First Cloud AI Journey (FCAJ) |
 | **Thời gian thực tập** | 26/08/2026 – 30/11/2026 |
 | **Dự án thực hiện** | **EduMedia AI** — Nền tảng lưu trữ bài giảng thông minh và tìm kiếm ngữ nghĩa trên AWS |
 | **Ngày nộp báo cáo** | 30/11/2026 |
-| **Người hướng dẫn (Mentor)** | `Lữ Hoàn Thiện` — `Quản lý chương trình` |
+| **Người hướng dẫn (Mentor)** | Lữ Hoàn Thiện — Quản lý chương trình |
 
 ---
 
