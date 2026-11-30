@@ -1,230 +1,126 @@
 ---
 title: "Event 2"
-date: 2026-09-26
+date: 2026-10-10
 weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-# Event 2: FCJ Build-a-thon Kick-off 2026 — Code the Future with CMC Global
+# Event 2: NextGen Builders — Hành trình từ Nền tảng Hạ tầng đến Kỹ sư AI Tuyến đầu
 
-![Poster chính thức sự kiện FCJ Build-a-thon Kick-off 2026](/images/4-EventParticipated/4.2-Event2/poster.png)
-
-- **Thời gian:** Thứ Bảy, 26/09/2026 (09:00 – 12:00)
-- **Địa điểm:** Văn phòng AWS Việt Nam, Tầng 26 Bitexco Financial Tower, Số 2 Hải Triều, Phường Bến Nghé, Quận 1, TP.HCM
+- **Thời gian:** Chủ Nhật, 25/10/2026 (09:00 – 12:00)
+- **Địa điểm:** TP. Hồ Chí Minh (Sự kiện cộng đồng AWS Student Builder Group)
 - **Vai trò:** Thực tập sinh / Builder tham dự
-- **Đơn vị tổ chức:** AWS First Cloud AI Journey (FCAJ), AWS Cloud Academy phối hợp cùng CMC Global
-
-### Khách mời & Diễn giả chính:
-1. **Anh Nguyễn Gia Hưng** — Head of Solutions Architecture tại AWS Vietnam & Campuchia, Founder First Cloud Journey (FCJ/FCAJ) & AWS Study Group
-2. **Anh Bùi Nhật Trường** — Technical Leader tại CMC Global (Thị trường Úc), Trưởng phòng Chuyển đổi số Sơn Kim
-3. **Chị Thái Thanh Nhàn** — Đại diện Ban Truyền thông & Tuyển dụng, CMC Global (MC điều phối)
-4. **Anh Thiện Lữ & Anh Phong Phạm** — Program Managers, First Cloud AI Journey (FCAJ)
+- **Đơn vị tổ chức:** AWS Student Builder Group (tiền thân là AWS Cloud Club, hoạt động từ 06/2025 và đổi tên ngày 14/01/2026) cùng đối tác doanh nghiệp & First Cloud AI Journey (FCJ)
 
 ---
 
-## Hình ảnh Check-in Tham Gia Sự Kiện
+## 1. Tổng quan sự kiện & Diễn giả
 
-| Check-in tại sự kiện | Tham dự cùng mọi người tại hội trường |
-| :---: | :---: |
-| ![Check-in cá nhân tại sự kiện](/images/4-EventParticipated/4.2-Event2/checkin-phuc-1.jpg) | ![Tham dự cùng mọi người tại hội trường](/images/4-EventParticipated/4.2-Event2/checkin-phuc-2.jpg) |
+### 1.1. Tổng quan & Mục tiêu sự kiện
+**NextGen Builders** là chương trình chào đón các thành viên mới do cộng đồng **AWS Student Builder Group** phối hợp cùng các kỹ sư doanh nghiệp và chương trình **First Cloud AI Journey (FCJ)** tổ chức. Sự kiện hướng tới việc trang bị nền tảng kiến thức thực chiến trải dài từ tầng hạ tầng bảo mật (**Security, EC2, Terraform**) đến tầng ứng dụng AI doanh nghiệp (**Forward Deployed Engineer & AI Contact Center**), đồng thời định hướng phương pháp tự học và phát triển sự nghiệp bền vững.
 
----
-
-## 1. Tổng quan sự kiện & Khởi động FCJ Build-a-thon 2026
-
-**FCJ Build-a-thon Kick-off 2026** là sự kiện đánh dấu cột mốc chuyển mình quan trọng của cộng đồng First Cloud Journey: từ mô hình đào tạo lý thuyết truyền thống sang mô hình **"Build thật — Sản phẩm thật"**.
-
-Chương trình được tổ chức với sự đồng hành của **CMC Global** — một trong những đối tác chiến lược hàng đầu của AWS tại Việt Nam và thị trường quốc tế, mang đến cho các builder cái nhìn thực tế về tiêu chuẩn tuyển dụng, cơ hội việc làm và các bài toán kỹ thuật AI Agent thực chiến trong doanh nghiệp.
-
-![Toàn cảnh hội trường sự kiện tại Văn phòng AWS Tầng 26 Bitexco](/images/4-EventParticipated/4.2-Event2/hall-overview.jpg)
-
----
-
-## 2. Phiên 1: Tinh thần Cộng đồng, Thực tế Tuyển dụng thời AI & Giá trị FCJ Build-a-thon
-
-- **Diễn giả:** Anh **Nguyễn Gia Hưng** — Head of Solutions Architecture tại AWS Vietnam & Campuchia; Founder First Cloud Journey (FCJ/FCAJ) & AWS Study Group.
-
-> **Về diễn giả Nguyễn Gia Hưng:** Anh Hưng hiện là Trưởng bộ phận Kiến trúc sư Giải pháp của AWS tại Việt Nam và Campuchia, với hơn 17 năm kinh nghiệm kiến trúc Cloud/Enterprise. Anh là người sáng lập và "linh hồn" dẫn dắt toàn bộ chương trình First Cloud Journey (FCAJ) cũng như cộng đồng AWS Study Group lớn nhất khu vực, trực tiếp kết nối nguồn tài trợ từ các lãnh đạo cấp cao AWS toàn cầu/ASEAN và hệ thống đối tác để mở ra cơ hội thực tập, việc làm cho hàng ngàn sinh viên.
-
-![Anh Hưng khai mạc sự kiện AWS First Cloud AI Journey](/images/4-EventParticipated/4.2-Event2/speaker-hung-intro.jpg)
-
-### 2.1. Vị thế của Cloud, AWS và Lịch sử Đầu tư tại Việt Nam
-Anh Hưng điểm lại chặng đường đầu tư bài bản và bền bỉ của AWS tại Việt Nam từ năm 2015 đến nay:
-- Không đơn thuần là "bán license ngắn hạn" như nhiều hãng công nghệ khác, AWS cam kết đầu tư chiều sâu vào **con người, hạ tầng và hệ sinh thái bản địa**: từ mở văn phòng tại TP.HCM (2017), Hà Nội (2019), xây dựng trạm Edge Location, Local Zones, đến kế hoạch xây dựng AWS Region tại Việt Nam trong tương lai.
-- AWS hiện là động cơ tăng trưởng lợi nhuận cốt lõi của tập đoàn Amazon, là nền tảng phục vụ hầu hết các định chế tài chính, ngân hàng số và kỳ lân công nghệ lớn tại Việt Nam (VPBank, Techcombank, VIB, VNG, MoMo, Masan, Grab...).
-
-| Lịch sử đầu tư của AWS tại Việt Nam (2015 – 2026) | Hệ sinh thái khách hàng đa dạng của AWS tại Việt Nam |
-| :---: | :---: |
-| ![Lịch sử đầu tư của AWS tại Việt Nam](/images/4-EventParticipated/4.2-Event2/aws-history-vietnam.jpg) | ![Khách hàng doanh nghiệp của AWS tại Việt Nam](/images/4-EventParticipated/4.2-Event2/aws-customers-vietnam.jpg) |
-
-### 2.2. "AWS is your competitive edge, not a job title"
-Anh Hưng nhấn mạnh một quan điểm định hướng nghề nghiệp rất thực tế: **Cloud hay AWS không còn là một chức danh công việc riêng biệt (job title), mà đã trở thành kiến thức nền tảng bắt buộc (baseline requirement) của mọi kỹ sư phần mềm**:
-- Dù bạn làm ở vị trí nào: AI Engineer, Backend Developer, Data Engineer, hay DevOps, việc nắm vững hạ tầng Cloud chính là lợi thế cạnh tranh sống còn (*competitive edge*).
-- Trong thời đại AI bùng nổ, thị trường không còn chỗ cho những bản CV "biết dùng công cụ chay". Khách hàng và nhà tuyển dụng yêu cầu ứng viên vừa phải có **nền tảng kỹ thuật vững chắc (Computer Science foundation)**, vừa phải có khả năng làm chủ các công cụ AI thế hệ mới.
-
-![AWS is your competitive edge, not a job title](/images/4-EventParticipated/4.2-Event2/aws-competitive-edge.jpg)
-
-### 2.3. Các Mental Model cốt lõi cho kỹ sư trẻ
-Anh Hưng chia sẻ những mô hình tư duy (mental models) đúc kết qua hơn 20 năm làm việc và tuyển dụng hàng trăm kỹ sư:
-1. **Sức mạnh của Brotherhood (Đồng đội):** *"Cá mập bơi theo đàn, chỉ có cá vàng mới bơi lung tung."* Thách thức của ngành công nghệ hiện nay quá lớn, không ai có thể đơn độc đi đường dài. Cần xây dựng cho mình một đội ngũ đồng hành đáng tin cậy.
-2. **Nghịch lý Jevons (Jevons Paradox) trong kỷ nguyên AI:** Khi AI giúp việc tạo phần mềm trở nên rẻ hơn và nhanh hơn, số lượng ứng dụng sinh ra sẽ bùng nổ theo cấp số nhân. Càng nhiều phần mềm được tạo ra thì **càng cần con người chịu trách nhiệm (human-in-the-loop) và có năng lực xử lý sự cố (troubleshooting under pressure)**.
-3. **Hai kỹ năng sống còn trong IT:** Dù role nào, mọi thứ đều quy về hai câu hỏi lớn của nhà tuyển dụng:
-   - *Bạn đã tự tay build được sản phẩm gì chạy thực tế trên production chưa?*
-   - *Khi hệ thống gặp sự cố, bạn có kinh nghiệm troubleshoot đến tận cùng không?*
-4. **Văn hóa "Pay it forward":** Trước khi đòi hỏi quyền lợi hay phàn nàn, hãy tự hỏi bản thân đã đóng góp được gì cho cộng đồng và tổ chức.
-5. **Tinh thần "Lì đòn" & Đầu tư cho bản thân:** *"Nếu bạn tiếc tiền đầu tư cho năng lực của chính mình, sếp sẽ tiếc tiền trả lương cho bạn."* Nghề công nghệ là nghề phải học cả đời, cần sự kiên trì bền bỉ vượt qua nghịch cảnh.
-
-
-### 2.4. Bản chất của FCJ Build-a-thon
-- **Không phải Hackathon ngắn hạn 24h–48h:** Các cuộc thi hackathon thường chỉ tạo ra sản phẩm MVP chắp vá mang tính trình diễn ý tưởng (pitching).
-- **Build-a-thon kéo dài 3 – 6 tháng:** Đòi hỏi sinh viên xây dựng sản phẩm thật, chạy trên AWS account thật, có sự đồng hành của các Mentor cấp cao, và bảo vệ dự án trước Ban giám khảo bên ngoài (các CIO, Giám đốc CNTT Ngân hàng và Doanh nghiệp lớn).
+### 1.2. Danh sách Ban tổ chức, Diễn giả & Khách mời
+- **Ban tổ chức & Diễn giả cộng đồng:**
+  1. **Bạn Sơn Nam** — Leader, *AWS Student Builder Group*
+  2. **Bạn Nguyễn Hồng Phúc** — Core Team, *AWS Student Builder Group*
+  3. **Bạn Nguyễn Thành Huy** — Thành viên nhóm *HCMUTE*
+  4. **Bạn Thái Duy** — Thành viên nhóm *HCMUTE*
+- **Khách mời doanh nghiệp & Cộng đồng:**
+  5. **Anh Trần Kiệt** — AI Engineer, *Re:AI*
+  6. **Anh Khiêm** — DevOps Engineer, *Steel Solution*
+  7. **Anh Lực & Bạn Hợp** — Admin chương trình *First Cloud AI Journey (FCJ)*
 
 ---
 
-## 3. Phiên 2: Cơ hội Nghề nghiệp tại CMC Global & Khảo sát Mentimeter
+## 2. Nội dung chuyên môn chi tiết
 
-- **Điều phối:** Chị **Thái Thanh Nhàn** — Đại diện Ban Truyền thông & Tuyển dụng, CMC Global.
+### 2.1. Tổng quan AWS Student Builder Group & Phương pháp học tập thực chiến
+- **Mạng lưới cộng đồng:** Hiện có **9 AWS Student Builder Group** tại TP.HCM và Hà Nội, kết nối thành mạng lưới phi lợi nhuận đồng hành xuyên suốt từ giảng đường đại học đến khi các thành viên đi làm tại các đối tác lớn của AWS (như VPBank...) và quay lại hỗ trợ thế hệ sau.
+- **Mô hình học tập 5 nhóm chuyên môn:** Thành viên được phân vào 5 mảng (**Software, DevOps, AI, Security, Data**), chia nhỏ mục tiêu học mỗi ngày theo lộ trình tài liệu chuẩn. Cuối tuần, đại diện từng nhóm thuyết trình lại kiến thức đã học (kể cả kiến thức môn học trên trường) và lưu trữ trên kênh YouTube cộng đồng để rèn tư duy hệ thống và kỹ năng giao tiếp.
 
-![MC Thanh Nhàn giới thiệu và trình chiếu mẫu SOUL trên máy chiếu](/images/4-EventParticipated/4.2-Event2/mc-nhan-soul-template.jpg)
+### 2.2. Session 1: Nền tảng Bảo mật (Security Foundation) — Diễn giả: Nguyễn Hồng Phúc
+- **Bộ ba cốt lõi CIA:**
+  - **Confidentiality (Tính bảo mật):** Chỉ người có quyền mới đọc được dữ liệu (mã hóa AES, RSA) — *Kiểm tra: Ai đọc được?*
+  - **Integrity (Tính toàn vẹn):** Dữ liệu chính xác, không bị sửa đổi trái phép (mã hash SHA, chữ ký số) — *Kiểm tra: Có bị sửa trái phép không?*
+  - **Availability (Tính sẵn sàng):** Hệ thống luôn hoạt động khi cần (backup, chống DDoS) — *Kiểm tra: Khi cần có dùng được không?* (Ví dụ: App ngân hàng không lộ dữ liệu nhưng không chuyển khoản được là vi phạm chữ A).
+- **Authentication vs. Authorization:**
+  - **Authentication (Xác thực - HTTP 401):** Trả lời câu hỏi *"Bạn là ai?"* (mật khẩu, vân tay, OTP).
+  - **Authorization (Phân quyền - HTTP 403):** Trả lời câu hỏi *"Bạn được phép làm gì?"*. Thiếu kiểm tra quyền truy cập đối tượng dẫn đến lỗ hổng **Broken Access Control** (Top 1 OWASP Top 10), như đổi ID đơn hàng trên URL để xem giỏ hàng người khác.
+- **Phân biệt 4 khái niệm rủi ro qua Demo SQL Injection:** Với payload `administrator'--` để vượt qua bước đăng nhập: trang đăng nhập là **Threat** (mối đe dọa), câu truy vấn SQL không lọc đầu vào là **Vulnerability** (lỗ hổng), hành vi chèn payload là **Exploit** (khai thác), và hậu quả lộ tài khoản quản trị là **Risk** (rủi ro).
+- **Tư duy phòng thủ hiện đại:** Thu hẹp bề mặt tấn công (**Attack Surface** — đóng các cổng nhạy cảm tránh bị quét Nmap), phòng thủ nhiều lớp (**Defense in Depth**), đặc quyền tối thiểu (**Least Privilege**) và **Zero Trust** (*"Never trust, always verify"*).
+- **Xử lý tình huống (Q&A):** Khi xảy ra đồng thời 2 sự cố trước giờ mở bán vé concert (CTV giữ nhầm quyền Admin và Web quá tải), cần đánh giá ngữ cảnh rủi ro thực tế: nếu có nguy cơ phá hoại nội bộ thì thu hồi quyền trước; nếu không thì ưu tiên khôi phục tính sẵn sàng để mở bán vé rồi điều chỉnh phân quyền ngay sau đó.
 
-### 3.1. Giới thiệu về CMC Global
-- Là khối kinh doanh quốc tế mũi nhọn của Tập đoàn Công nghệ CMC (CMC Corp), sở hữu hơn 10 văn phòng tại 30 quốc gia trên thế giới, với các trung tâm công nghệ lớn tại Hà Nội, Đà Nẵng và TP.HCM.
-- Giới thiệu chương trình **Fresher Tech Camp** — chương trình ươm mầm tài năng công nghệ đã vận hành đến năm thứ 4, hỗ trợ đào tạo chuyên sâu và thực tập có phụ cấp cho sinh viên tiềm năng.
+### 2.3. Session 2: Làm quen với Amazon EC2 — Diễn giả: Nguyễn Thành Huy
+- **Kiến trúc hạ tầng & Quy tắc đặt tên Instance Types:**
+  - Triển khai theo **Region** (tối ưu độ trễ, tuân thủ pháp lý, chi phí) và **Availability Zone (AZ)** (cách ly lỗi vật lý khi chạy Multi-AZ).
+  - Giải mã tên gọi (ví dụ `c7gn.2xlarge`): `c` (họ Compute), `7` (thế hệ 7), `g` (chip Graviton), `n` (tối ưu mạng), `2xlarge` (kích thước), thuộc 6 nhóm họ phục vụ từng bài toán tải khác nhau.
+- **So sánh 4 mô hình thanh toán (Pricing Models):**
 
-### 3.2. Khảo sát nhu cầu sử dụng AI qua Mentimeter
-Ban tổ chức tổ chức khảo sát trực tiếp thông qua mã QR Mentimeter với câu hỏi: *"Nếu có một trợ lý AI xử lý tác vụ lớn nhất trong ngày, nhu cầu lớn nhất của bạn là gì?"*:
-- Các từ khóa nổi bật được hội trường bình chọn nhiều nhất: **Coding, Research, Task Automation, Debugging, GenAI, Continuous Learning**.
-- Khảo sát mở ra cầu nối dẫn dắt vào bài toán thực tế: Làm thế nào để xây dựng một con AI Agent tùy biến chuyên sâu theo đúng nhu cầu đặc thù của doanh nghiệp?
+| Mô hình thanh toán | Đặc điểm & Mức tiết kiệm | Trường hợp áp dụng tối ưu |
+|---|---|---|
+| **On-Demand** | Linh hoạt cao nhất, trả theo giây/giờ, không cam kết, đơn giá cao nhất | Hệ thống mới, tải biến động khó dự đoán hoặc phần cốt lõi không được phép gián đoạn |
+| **Spot Instances** | Tận dụng tài nguyên dư của AWS, **rẻ hơn tới 90%**, có thể bị thu hồi với cảnh báo trước 2 phút | Tác vụ chịu lỗi/gián đoạn, batch processing, môi trường test, **CI/CD** |
+| **Savings Plans & Reserved Instances** | Cam kết mức sử dụng 1–3 năm, tiết kiệm **66%–75%** chi phí | Hệ thống production có tải ổn định, dự đoán được dài hạn |
 
-![Khán giả theo dõi màn hình khảo sát và minigame](/images/4-EventParticipated/4.2-Event2/lucky-draw-minigame.jpg)
+- **Mạng & Bảo mật trên EC2:**
+  - **Security Group (SG):** Tường lửa ảo dạng *Stateful*, chỉ chứa luật *Allow*, thiết lập tách tầng (Web Server ở Public Subnet mở port 80/443; RDS ở Private Subnet chỉ mở port 3306 cho nguồn từ chính SG của Web Server).
+  - **Quản lý IP:** Phân biệt **Private IP** (nội bộ VPC), **Public IP** (đổi khi stop/start), và **Elastic IP** (IP tĩnh — lưu ý AWS tính phí Public IPv4 từ tháng 02/2024).
+- **Bộ ba Lưu trữ & Khôi phục (EBS – AMI – Snapshot):**
+  - **EBS:** Ổ đĩa ảo gắn theo AZ (ưu tiên **gp3** thay gp2 để tối ưu chi phí; hỗ trợ mã hóa AES-256, Multi-Attach, Elastic Volumes).
+  - **AMI:** Bản mẫu đóng gói OS và ứng dụng (Public, Marketplace, Private, Shared) giúp khởi tạo máy chủ đồng nhất.
+  - **Snapshot:** Bản sao lưu gia tăng (incremental) lưu trên Amazon S3, phục vụ Disaster Recovery sang Region khác.
+- **Góc nhìn doanh nghiệp (Anh Khiêm – DevOps Engineer):** Các dịch vụ như EKS hay Elastic Beanstalk đều vận hành trên nền EC2. Sử dụng AMI từ AWS Marketplace giúp hợp nhất hóa đơn bên thứ ba (như MongoDB) về chung hóa đơn AWS, đồng thời kết hợp **Golden AMI** với **Auto Scaling Group** để mở rộng hệ thống chuẩn hóa và nhanh chóng.
 
----
+### 2.4. Session 3: Infrastructure as Code với Terraform — Diễn giả: Thái Duy
+- **Hạn chế của thao tác thủ công (ClickOps):** Dễ sai sót khi cấu hình nhiều bước, thiếu kiểm soát phiên bản (audit/versioning), khó nhân rộng và dễ gặp hiện tượng lệch cấu hình (**Configuration Drift**).
+- **Tư duy Declarative với HCL:** Kỹ sư khai báo trạng thái hạ tầng mong muốn (*cái gì*), còn thứ tự khởi tạo (*như thế nào*), quản lý trạng thái (**State Management**), đồ thị phụ thuộc (**Dependency Graph**) và chạy song song (**Parallelism**) do Terraform Engine tự động xử lý trên đa nền tảng Cloud.
+- **Quy trình 4 bước & Cấu trúc HCL:**
+  - Workflow chuẩn: `terraform init` (tải Provider) ➔ `terraform plan` (dry-run đối chiếu manifest, state file và cloud) ➔ `terraform apply` (triển khai thật) ➔ `terraform destroy` (thu hồi hạ tầng).
+  - 7 block cốt lõi: `terraform`, `provider`, `resource`, `variable`, `locals`, `data`, `output`.
+- **Bài học từ Demo & Q&A:** Khi dựng hạ tầng gồm VPC, Internet Gateway, Subnet, Route Table, Security Group, EC2 và S3, cần lưu ý 2 lỗi thực tế giữa bước `plan` và `apply`: (1) IAM User thiếu quyền khiến `plan` thành công nhưng `apply` thất bại; (2) Chỉnh sửa thủ công trên Console xen giữa lúc chạy `plan` và `apply` làm lệch file State gây xung đột tài nguyên.
 
-## 4. Phiên 3: Deep-dive Kỹ thuật — Xây dựng Production Triage Bot & Coding Agent trên Slack
-
-- **Diễn giả:** Anh **Bùi Nhật Trường** — Technical Leader tại CMC Global (phụ trách thị trường Úc), Trưởng phòng Chuyển đổi số Sơn Kim.
-
-![Anh Bùi Nhật Trường trình bày chủ đề Triage Bot from idea to production](/images/4-EventParticipated/4.2-Event2/speaker-truong-intro.jpg)
-
-### 4.1. Bối cảnh bài toán thực tế (Problem Context)
-- Team kỹ sư của CMC Global làm việc tại Việt Nam, trong khi khách hàng và business team ở Úc với khoảng chênh lệch múi giờ **3 – 4 tiếng**.
-- Khi đối tác Úc báo lỗi hay yêu cầu hỗ trợ vào sáng sớm, đội ngũ kỹ sư tại Việt Nam vẫn chưa bắt đầu ca làm việc.
-- **Mục tiêu:** Xây dựng một **Triage Bot** tự động tương tác trên Slack để thu thập toàn bộ ngữ cảnh sự cố (*stakeholder context*) kết hợp tín hiệu giám sát hệ thống (*monitoring signals* từ AWS CloudWatch, Datadog, Sumo Logic). Khi kỹ sư Việt Nam thức dậy lúc 8:30 sáng, toàn bộ báo cáo phân loại lỗi đã sẵn sàng.
-
-### 4.2. Kiến trúc Hệ thống Toàn cảnh (The Full Picture)
-
-Anh Trường phân tích chi tiết sơ đồ kiến trúc của **Market Slack Bot** được xây dựng trên nền tảng **Claude Code / Clawbot Harness Tool**:
-
-![Sơ đồ kiến trúc The Full Picture của Market Slack Bot](/images/4-EventParticipated/4.2-Event2/bot-architecture-diagram.jpg)
-
-#### Chi tiết các khối thành phần kỹ thuật cốt lõi:
-1. **Lớp Soul (SOUL.md Layer — lấy cảm hứng từ OpenClaw):**
-   - Thay vì sửa vào core logic của Agent, nhóm tách riêng file SOUL.md để định nghĩa: *Persona (tính cách thân thiện, chuyên nghiệp), Scope làm việc (những việc ĐƯỢC LÀM và KHÔNG ĐƯỢC LÀM), Tone & Style giao tiếp*.
-   - Cho phép một request có thể phối hợp nhiều sub-agent chuyên biệt (Developer, Tester, Reviewer, Jira Updater) mà không gây xung đột vai trò.
-2. **Slack Socket Mode:**
-   - Kết nối hai chiều qua WebSocket an toàn, **không cần mở public IP hay mở inbound port** ra ngoài Internet, giảm thiểu tối đa bề mặt tấn công.
-3. **Response Gate (Bộ lọc phản hồi & Định tuyến mô hình):**
-   - Xác định xem bot có nên trả lời tin nhắn hay giữ im lặng (tránh spam trong channel khi mọi người chào hỏi thông thường).
-   - **Tối ưu chi phí token (FinOps):** Phân luồng câu hỏi đơn giản tới model rẻ như **Claude Haiku** (~$0.25–$1.00/1M tokens) thay vì lạm dụng các model đắt đỏ như **Sonnet/Opus** ($3.00–$15.00/1M tokens).
-4. **Quản lý Bộ nhớ (Memory Management):**
-   - Lưu trữ toàn bộ tương tác theo thread vào Database. Mỗi lượt tương tác, bot chủ động trích xuất và tinh chỉnh lại ngữ cảnh (*refine memory*) thay vì nối chuỗi vô hạn làm tràn context window.
-5. **Cơ chế Scheduler chống sập qua restart ("A schedule had to survive a restart"):**
-   - Để bot tự động nhắc nhở review PR trên 8 repository, bot cần quản lý Cron jobs.
-   - Do container có thể bị deploy lại định kỳ làm mất process cron cục bộ, bot lưu trạng thái scheduler vào Database và gọi qua một Internal API để nạp lại đầy đủ các lịch trình mỗi khi container khởi động lại.
-6. **Bảo mật Guardrails & Hooks:**
-   - Cài đặt các pre-hook / post-hook (bash scripts) kiểm soát câu trả lời, ngăn chặn tình trạng AI tự ý xóa dữ liệu hoặc làm lộ secret key / file .env.
-
-| Khối Response Gate: Biết khi nào nên im lặng | Cơ chế Scheduler sống sót qua container restart |
-| :---: | :---: |
-| ![Response Gate](/images/4-EventParticipated/4.2-Event2/bot-response-gate.jpg) | ![Bot Scheduler](/images/4-EventParticipated/4.2-Event2/bot-scheduler.jpg) |
-
-
-### 4.3. Demo Thực tế trên Slack (Live Production Demo)
-Anh Trường trình diễn kịch bản chạy thực tế giữa hai màn hình song song:
-- **Tình huống 1 (Follow-up tự động):** Stakeholder báo bận 1 phút sau quay lại → Đúng 60 giây sau, bot tự động ping nhắc nhở tiếp tục xử lý.
-- **Tình huống 2 (Triage lỗi Cloudflare 500):** Khách hàng báo sự cố web down → Bot hỏi mã lỗi, khoanh vùng phạm vi → Tự động phân loại Severity → Gửi báo cáo tóm tắt vào #market-triage cho kỹ sư.
-- **Tình huống 3 (Tự động hóa Jira Ticket):** Khách hàng gửi file CSV danh sách UUID cần check → Bot đề xuất tạo ticket → Khi kỹ sư xác nhận, bot tự động gọi API tạo Jira issue hoàn chỉnh có đính kèm file CSV.
-
-![Màn hình Demo thực tế bot xử lý sự cố trên Slack](/images/4-EventParticipated/4.2-Event2/slack-demo-triage.jpg)
+### 2.5. Session 4: Forward Deployed Engineer (FDE) & Thực tế sản phẩm AI — Diễn giả: Anh Trần Kiệt (Re:AI)
+- **Xu hướng nghề nghiệp FDE:** Bắt nguồn từ Palantir (2007) và phổ biến mạnh mẽ bởi OpenAI, Anthropic. FDE là kỹ sư AI "tuyến đầu" làm việc trực tiếp cùng khách hàng doanh nghiệp để biến công nghệ AI thành giải pháp giải quyết bài toán thương mại thực tế.
+- **5 trụ cột năng lực của FDE:**
+  1. **Software Engineer** (nền tảng kỹ thuật phần mềm vững chắc).
+  2. **AI Engineer** (làm chủ LLM, RAG, MCP, Memory, Context Engineering).
+  3. **AI Solution Architect** (đảm bảo triển khai ổn định, kiểm soát edge cases).
+  4. **Domain Knowledge** (am hiểu nghiệp vụ và quy định bảo mật dữ liệu PII trong ngân hàng, y tế...).
+  5. **Solution Architect** (tư vấn lộ trình kiến trúc tổng thể).
+- **Case Study & Live Demo hệ thống AI Contact Center cho Ngân hàng:**
+  - **Bài toán & Hiệu quả:** Giải quyết quá tải sàng lọc hàng ngàn CV mỗi tháng cho bộ phận HR ngân hàng cùng các nghiệp vụ tổng đài tự động (xác thực danh tính khóa thẻ, tra cứu giao dịch). Hệ thống PoC trên **800 cuộc gọi** đạt tỷ lệ nhận diện đúng ý định và xử lý tới **93%**.
+  - **Kiến trúc kỹ thuật:** Chuỗi xử lý Cascade **Speech-to-Text ➔ LLM (Amazon Bedrock) ➔ Text-to-Speech**, vận hành trên hạ tầng đáp ứng tiêu chuẩn khắt khe của ngân hàng (triển khai on-premise hoặc Private Cloud, chạy Multi-AZ đảm bảo High Availability, xử lý GPU song song, mạng Private VPC, mã hóa KMS, xoay vòng key tự động với Secrets Manager và giám sát bảo mật qua GuardDuty/CloudTrail).
+  - **Bảo mật AI & Xử lý hậu kỳ (Q&A):** Phòng chống **Prompt Injection** bằng cách tách biệt System Prompt và input người dùng qua thẻ tag, lọc đầu vào độc hại bằng lớp **Guardrails**, và dùng một LLM độc lập kiểm định đầu ra trước khi chuyển thành giọng nói; đồng thời lưu trữ bản ghi audio/video, tạo transcript, trích xuất trường thông tin và chấm điểm ứng viên tự động sau cuộc gọi.
 
 ---
 
-## 5. Phiên 4: Hỏi Đáp (Q&A) & Hands-on Minigame
+## 3. Những bài học tâm đắc nhất (Key Takeaways)
 
-### 5.1. Các câu hỏi kỹ thuật nổi bật trong phần Q&A
+1. **Sự chủ động là chìa khóa tạo ra cơ hội:** Kiến thức tự học chỉ thực sự phát huy giá trị khi ta chủ động đứng lên chia sẻ, đặt câu hỏi và chứng minh năng lực trước cộng đồng và nhà tuyển dụng.
+2. **Bắt đầu từ bài toán và nguyên nhân gốc rễ (Root Cause), không chạy theo "hype":** Kỹ sư giỏi không áp dụng công nghệ mới chỉ vì trào lưu mà lắng nghe vấn đề của người dùng bằng ngôn ngữ nghiệp vụ, tìm đúng nguyên nhân gốc rễ để chọn giải pháp đơn giản, tiết kiệm và hiệu quả nhất.
+3. **Kiến thức nền tảng và kỹ năng giao tiếp vẫn là gốc rễ:** Mọi hệ thống AI hiện đại đều vận hành trên nền tảng cốt lõi của mạng máy tính, bảo mật (CIA, Least Privilege), máy chủ (EC2), tự động hóa (Terraform) và sự thấu hiểu giữa con người với con người.
+4. **Sự tự tin của kỹ sư Việt Nam:** Khi nắm chắc kiến thức nền tảng trên giảng đường kết hợp thực hành nghiêm túc, sinh viên và kỹ sư Việt Nam hoàn toàn đủ năng lực xây dựng các sản phẩm công nghệ đạt chuẩn quốc tế.
+
+---
+
+## 4. Kế hoạch hành động sau sự kiện (Action Plan)
+
+1. **Sinh hoạt đều đặn trong nhóm chuyên môn của CLB:** Hoàn thành mục tiêu học tập mỗi ngày theo lộ trình tài liệu và đăng ký thuyết trình vào cuối tuần để rèn tư duy hệ thống lẫn kỹ năng trình bày.
+2. **Thực hành triển khai hạ tầng AWS & Terraform:** Tự tay dựng kiến trúc mạng cơ bản (VPC phân tách Public/Private Subnet, EC2, Security Group) và chuyển đổi toàn bộ sang mã nguồn Terraform để thành thạo chu trình `init - plan - apply - destroy`.
+3. **Xây dựng một bản thử nghiệm thực tế (PoC):** Xác định một bài toán thực tế trong học tập hoặc đời sống, thiết kế giải pháp kết hợp Cloud và AI/LLM, triển khai lên AWS, đo lường hiệu quả và chia sẻ kết quả lên cộng đồng hoặc LinkedIn để nhận phản hồi.
+
+---
+
+## 5. Lời kết & Trải nghiệm sự kiện
 
 {{< rawhtml >}}
 <div class="qa-card">
   <div class="qa-header">
-    Câu hỏi 1: Ngữ cảnh dự án nội bộ
-  </div>
-  <div class="qa-question">
-    <strong>Người hỏi:</strong> Làm sao để bot hiểu ngữ cảnh dự án và quy trình nội bộ của công ty?
+    Đúc kết trải nghiệm sau sự kiện NextGen Builders
   </div>
   <div class="qa-answer">
-    <strong>Diễn giả (Anh Trường):</strong> Sử dụng <strong>Model Context Protocol (MCP)</strong> để kết nối bot với kho tài liệu Confluence nội bộ. Bot tra cứu chuẩn phân loại bug và quy trình vận hành trực tiếp từ wiki của công ty một cách tự động.
-  </div>
-</div>
-
-<div class="qa-card">
-  <div class="qa-header">
-    Câu hỏi 2: Kiểm soát hiện tượng AI ảo giác (Hallucination)
-  </div>
-  <div class="qa-question">
-    <strong>Người hỏi:</strong> Làm sao tránh AI bị ảo giác (hallucination) chọn nhầm channel Slack khi bắn thông báo khẩn?
-  </div>
-  <div class="qa-answer">
-    <strong>Diễn giả (Anh Trường):</strong> Áp dụng nguyên tắc cốt lõi: <strong>Cái gì cần độ chính xác 100% thì cấu hình cứng (hard-code/config file)</strong>; phần nào cần linh hoạt xử lý ngôn ngữ tự nhiên mới giao cho LLM phân tích.
-  </div>
-</div>
-
-<div class="qa-card">
-  <div class="qa-header">
-    Câu hỏi 3: Phân quyền và an toàn thực thi lệnh
-  </div>
-  <div class="qa-question">
-    <strong>Người hỏi:</strong> Phân quyền và bảo mật như thế nào khi bot có quyền chạy các câu lệnh trên hệ thống?
-  </div>
-  <div class="qa-answer">
-    <strong>Diễn giả (Anh Trường):</strong> Cấp quyền tối thiểu (Least Privilege), chạy bot trong môi trường sandbox cô lập hoàn toàn, và dùng các Hook script để kiểm tra chặt chẽ input/output trước khi thực thi.
+    Buổi sự kiện <strong>NextGen Builders</strong> đã mang lại cho em một bức tranh toàn cảnh và liền mạch từ tầng hạ tầng bảo mật cốt lõi (Security, EC2, Terraform) cho đến tầng ứng dụng thực tế tại doanh nghiệp (AI Contact Center, vai trò Forward Deployed Engineer). Sự kiện không chỉ củng cố nền tảng kỹ thuật mà còn truyền cảm hứng mạnh mẽ về thái độ học tập chủ động, giúp em định hướng rõ ràng lộ trình phát triển bản thân trong lĩnh vực Cloud và AI.
   </div>
 </div>
 {{< /rawhtml >}}
-
-### 5.2. Hands-on Mini Game: Thiết kế Cấu trúc file SOUL.md
-Các bạn sinh viên xung phong lên bảng chia sẻ tư duy định hình "linh hồn" cho một con bot. Anh Trường tổng kết template chuẩn của một file SOUL.md phục vụ doanh nghiệp:
-```yaml
-name: TriageBot
-role: Senior Incident Triage & Support Specialist
-default_model: claude-3-haiku
-tone_and_style:
-  internal_engineers: concise, technical, direct, structured
-  external_stakeholders: empathetic, polite, non-technical, clarifying
-skills:
-  - confluence_search
-  - jira_ticket_creator
-  - log_query_cloudwatch
-anti_patterns:
-  - Do not expose stack traces or raw database queries to stakeholders.
-  - Never execute destructive commands without human confirmation.
-out_of_scope:
-  - Financial questions, salary inquiries, contract terms.
-```
-
----
-
-## 6. Bài học Rút ra & Ứng dụng Thực tế vào Dự án EduMedia AI
-
-Tham dự sự kiện đã mang lại cho em những góc nhìn thực chiến quý giá để hoàn thiện dự án thực tập **EduMedia AI**:
-
-1. **Ứng dụng triết lý Soul & Scope vào Multi-Agent:**
-   - Trong hệ thống EduMedia AI, em áp dụng kiến trúc tách bạch vai trò tương tự: hàm Lambda Ingest (`agentsys-ingest`) chỉ làm nhiệm vụ trích xuất đặc trưng; hàm API (`agentsys-api`) làm nhiệm vụ giao tiếp; và Amazon Bedrock đóng vai trò Planner với scope prompt được rào chắn cẩn thận.
-2. **Tối ưu hóa FinOps & Định tuyến Mô hình (Model Routing):**
-   - Bài học về Response Gate của anh Trường giúp em củng cố quyết định kiến trúc trong EduMedia AI: Sử dụng **Amazon Titan Embeddings V2 (256 chiều)** và **Nova Lite** cho các tác vụ phân tích phổ thông để giữ chi phí ở mức gần như bằng $0, thay vì gọi các model lớn tốn kém.
-3. **Tư duy xây dựng sản phẩm bền vững:**
-   - Thấm thía lời dặn của anh Hưng về tinh thần "Lì đòn", sự chủ động hands-on trên môi trường thật và tính kỷ luật khi theo đuổi ngành Điện toán Đám mây.
-
----
-
-**Liên quan:** [4.1. Event 1: AWS Community Day (August 2026)](../4.1-event1/) · [2. Bản đề xuất](../../2-proposal/) · [5. Workshop](../../5-workshop/)

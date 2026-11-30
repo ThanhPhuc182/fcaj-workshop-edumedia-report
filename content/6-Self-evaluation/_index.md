@@ -10,13 +10,13 @@ pre: " <b> 6. </b> "
 
 | Field | Details |
 | :--- | :--- |
-| **Intern Name** | `[Nguyen Thanh Phuc]` (`[23521211]` — `[University of Information Technology (UIT)]`) |
+| **Intern Name** | `Nguyen Thanh Phuc` (`23521211` — `University of Information Technology (UIT)`) |
 | **Host Organization** | Amazon Web Services Vietnam Co., Ltd. |
 | **Program** | First Cloud AI Journey (FCAJ) |
 | **Internship Period** | August 26, 2026 – November 30, 2026 |
 | **Capstone Project** | **EduMedia AI** — Smart Lecture Storage & Semantic Search Platform on AWS |
 | **Submission Date** | November 30, 2026 |
-| **Mentor** | `[Lữ Hoàn Thiện]` — `[Program Manager]` |
+| **Mentor** | `Lu Hoan Thien` — `Program Manager` |
 
 ---
 

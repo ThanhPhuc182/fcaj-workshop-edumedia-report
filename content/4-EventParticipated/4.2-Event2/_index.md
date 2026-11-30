@@ -1,229 +1,126 @@
 ---
 title: "Event 2"
-date: 2026-09-26
+date: 2026-10-10
 weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-# Event 2: FCJ Build-a-thon Kick-off 2026 — Code the Future with CMC Global
+# Event 2: NextGen Builders — From Infrastructure Foundations to Forward Deployed AI Engineering
 
-![Official event poster for FCJ Build-a-thon Kick-off 2026](/images/4-EventParticipated/4.2-Event2/poster.png)
-
-- **Date & Time:** Saturday, September 26, 2026 (09:00 AM – 12:00 PM)
-- **Location:** AWS Vietnam Office, 26th Floor, Bitexco Financial Tower, No. 2 Hai Trieu, Ben Nghe Ward, District 1, Ho Chi Minh City
-- **Role:** Intern / Participating Builder
-- **Organizers:** AWS First Cloud AI Journey (FCAJ), AWS Cloud Academy in collaboration with CMC Global
-
-### Key Guests & Keynote Speakers:
-1. **Mr. Nguyen Gia Hung** — Head of Solutions Architecture at AWS Vietnam & Cambodia, Founder First Cloud Journey (FCJ/FCAJ) & AWS Study Group
-2. **Mr. Bui Nhat Truong** — Technical Leader at CMC Global (Australia Market), Head of Digital Transformation at Son Kim Group
-3. **Ms. Thai Thanh Nhan** — Communications & Talent Acquisition Representative, CMC Global (Event MC)
-4. **Mr. Thien Lu & Mr. Phong Pham** — Program Managers, First Cloud AI Journey (FCAJ)
+- **Date:** Sunday, October 25, 2026 (09:00 AM – 12:00 PM)
+- **Location:** Ho Chi Minh City (AWS Student Builder Group Community Event)
+- **Role:** Intern / Builder attendee
+- **Organized by:** AWS Student Builder Group (formerly AWS Cloud Club, active since June 2025 and officially rebranded on January 14, 2026) in collaboration with industry guests and First Cloud AI Journey (FCJ)
 
 ---
 
-## Event Check-in & Attendance
+## 1. Event Overview & Speakers
 
-| Check-in at the Event | Attending Keynote at the Hall |
-| :---: | :---: |
-| ![Check-in at the event](/images/4-EventParticipated/4.2-Event2/checkin-phuc-1.jpg) | ![Attending keynote at the hall](/images/4-EventParticipated/4.2-Event2/checkin-phuc-2.jpg) |
+### 1.1. Event Overview & Objectives
+**NextGen Builders** is an onboarding and technical orientation program organized by the **AWS Student Builder Group** alongside industry engineers and the **First Cloud AI Journey (FCJ)** community. The event aimed to equip participants with practical knowledge spanning from foundational cloud infrastructure and security (**Security, EC2, Terraform**) to enterprise AI solutions (**Forward Deployed Engineer & AI Contact Center**), while fostering sustainable self-learning habits.
 
----
-
-## 1. Event Overview & FCJ Build-a-thon 2026 Kick-off
-
-The **FCJ Build-a-thon Kick-off 2026** represents an essential milestone in the evolution of the First Cloud Journey community: transitioning from traditional lecture-based training to a **"Hands-on Product Building"** paradigm.
-
-Organized in partnership with **CMC Global** — a premier strategic partner of AWS in Vietnam and global markets, the event provided participants with direct insights into contemporary hiring expectations, industry opportunities, and practical enterprise AI Agent implementations.
-
-![Overview of the event hall at AWS Vietnam Bitexco Office](/images/4-EventParticipated/4.2-Event2/hall-overview.jpg)
-
----
-
-## 2. Session 1: Community Spirit, AI-Era Hiring Realities & FCJ Build-a-thon Core Values
-
-- **Speaker:** Mr. **Nguyen Gia Hung** — Head of Solutions Architecture at AWS Vietnam & Cambodia; Founder First Cloud Journey (FCJ/FCAJ) & AWS Study Group.
-
-> **About the Speaker:** Mr. Nguyen Gia Hung is the Head of Solutions Architecture for AWS across Vietnam and Cambodia, with over 17 years of enterprise cloud architecture leadership. He is the founder and guiding spirit of the First Cloud Journey (FCAJ) initiative and the AWS Study Group community, directly securing sponsorship from global/ASEAN AWS executives and enterprise partners to build high-impact cloud internship and career pathways for university students.
-
-![Opening keynote by Mr. Nguyen Gia Hung](/images/4-EventParticipated/4.2-Event2/speaker-hung-intro.jpg)
-
-### 2.1. Cloud Stature, AWS Ecosystem & Long-Term Investment in Vietnam
-Mr. Hung reflected on AWS's strategic journey in Vietnam since 2015:
-- Unlike typical short-term software subscription models, AWS focuses on deep, sustainable investments in **people, local talent, and foundational infrastructure**: establishing official entities in HCMC (2017) and Hanoi (2019), launching Edge Locations, Local Zones, and progressing toward future AWS Region development in Vietnam.
-- AWS serves as the principal profit engine of Amazon, powering major commercial banks, fintechs, and tech enterprises in Vietnam (VPBank, Techcombank, VIB, VNG, MoMo, Masan, Grab...).
-
-| AWS Investment History in Vietnam (2015 – 2026) | Diverse Customer Base in Vietnam |
-| :---: | :---: |
-| ![AWS Investment History in Vietnam](/images/4-EventParticipated/4.2-Event2/aws-history-vietnam.jpg) | ![AWS Enterprise Customers in Vietnam](/images/4-EventParticipated/4.2-Event2/aws-customers-vietnam.jpg) |
-
-### 2.2. "AWS is your competitive edge, not a job title"
-Mr. Hung emphasized that **Cloud and AWS are no longer isolated job titles, but mandatory baseline competencies for all software engineers**:
-- Regardless of role — whether AI Engineer, Backend Developer, Data Engineer, or DevOps — proficiency in Cloud infrastructure serves as a vital competitive edge.
-- In the generative AI era, hiring managers expect candidates to possess both **solid Computer Science fundamentals** and the ability to leverage modern AI tools effectively.
-
-![AWS is your competitive edge, not a job title](/images/4-EventParticipated/4.2-Event2/aws-competitive-edge.jpg)
-
-### 2.3. Core Mental Models for Young Engineers
-Drawing from over 20 years of technical leadership, Mr. Hung shared essential mental models:
-1. **The Power of Brotherhood:** *"Sharks swim in schools; only goldfish drift aimlessly."* Industry challenges are increasingly complex; engineers must cultivate reliable, collaborative networks to sustain long-term career growth.
-2. **Jevons Paradox in Software Engineering:** As AI reduces software development costs, the total volume of software will explode exponentially. More software inherently demands **greater human accountability (human-in-the-loop) and advanced troubleshooting capabilities under production pressure**.
-3. **Two Fundamental Engineering Inquiries:** Every technical assessment boils down to two core proofs:
-   - *Have you personally built and deployed a production-grade system?*
-   - *When critical incidents arise, can you debug and resolve them down to root causes?*
-4. **"Pay it forward" Culture:** Prioritize contributing to the community and team before seeking personal perks or voicing complaints.
-5. **Resilience & Self-Investment:** *"If you hesitate to invest in your own skills, employers will hesitate to invest in your compensation."* Technology demands continuous, lifelong learning.
-
-### 2.4. Distinction of FCJ Build-a-thon
-- **Not a 24–48 Hour Hackathon:** Short hackathons frequently result in superficial MVP prototypes and pitch decks.
-- **A 3- to 6-Month Real-World Building Program:** Requires builders to engineer genuine, fully functional architectures on live AWS accounts, mentored by senior architects, and evaluated by external industry judges (enterprise CIOs and IT Directors).
+### 1.2. Organizers, Speakers & Industry Guests
+- **Community Organizers & Speakers:**
+  1. **Sơn Nam** — Leader, *AWS Student Builder Group*
+  2. **Nguyễn Hồng Phúc** — Core Team, *AWS Student Builder Group*
+  3. **Nguyễn Thành Huy** — Member, *HCMUTE Group*
+  4. **Thái Duy** — Member, *HCMUTE Group*
+- **Industry & Community Guests:**
+  5. **Anh Trần Kiệt** — AI Engineer, *Re:AI*
+  6. **Anh Khiêm** — DevOps Engineer, *Steel Solution*
+  7. **Anh Lực & Bạn Hợp** — Admins, *First Cloud AI Journey (FCJ)*
 
 ---
 
-## 3. Session 2: Career Opportunities at CMC Global & Mentimeter Pulse Survey
+## 2. Detailed Technical Sessions
 
-- **Host:** Ms. **Thai Thanh Nhan** — Communications & Talent Acquisition Representative, CMC Global.
+### 2.1. AWS Student Builder Group Overview & Practical Learning Methodology
+- **Community Network:** Currently comprises **9 AWS Student Builder Groups** across Ho Chi Minh City and Hanoi, forming a non-profit network that supports members from university through graduation and into careers at major AWS partners (such as VPBank), where alumni return to mentor the next generation.
+- **5 Technical Track Learning Model:** Members are organized into 5 specialized tracks (**Software, DevOps, AI, Security, Data**), breaking down daily study goals from curated learning materials. Every weekend, representatives present what they have learned (including university coursework) and archive recordings on the community YouTube channel to sharpen structured thinking and communication skills.
 
-![Ms. Nhan presenting the SOUL template on the main screen](/images/4-EventParticipated/4.2-Event2/mc-nhan-soul-template.jpg)
+### 2.2. Session 1: Security Foundation — Speaker: Nguyễn Hồng Phúc
+- **The CIA Triad:**
+  - **Confidentiality:** Ensuring only authorized parties can read data (via encryption such as AES, RSA) — *Check: Who can read it?*
+  - **Integrity:** Ensuring data accuracy without unauthorized modification in transit or at rest (via SHA hashes, digital signatures) — *Check: Has it been altered?*
+  - **Availability:** Ensuring systems remain accessible when needed (via backups, DDoS mitigation) — *Check: Is it usable when needed?* (e.g., a banking app that leaks no data but fails to process transfers violates Availability).
+- **Authentication vs. Authorization:**
+  - **Authentication (HTTP 401):** Answers *"Who are you?"* (passwords, biometrics, OTP).
+  - **Authorization (HTTP 403):** Answers *"What are you allowed to do?"*. Missing object-level permission checks lead to **Broken Access Control** (OWASP Top 10 #1), such as changing an order ID in a URL to view another user's cart.
+- **Distinguishing 4 Risk Concepts via SQL Injection Demo:** Using the payload `administrator'--` to bypass login authentication: the login page represents the **Threat**, the unvalidated SQL query is the **Vulnerability**, injecting the payload is the **Exploit**, and unauthorized admin account exposure is the **Risk**.
+- **Modern Defense Principles:** Minimizing the **Attack Surface** (closing unnecessary ports against Nmap scans), **Defense in Depth** (layered controls across Firewall, Auth, and Encryption), **Least Privilege**, and **Zero Trust** (*"Never trust, always verify"*).
+- **Incident Prioritization Case (Q&A):** When facing two simultaneous incidents right before a concert ticket launch (a contractor mistakenly holding Admin rights and web traffic overload), prioritization depends on risk context: revoke excessive privileges first if insider sabotage is plausible; otherwise, restore availability to launch sales and adjust permissions immediately afterward.
 
-### 3.1. About CMC Global
-- The global business division of CMC Corporation, operating across 10+ offices in 30 countries worldwide, with major technical hubs in Hanoi, Da Nang, and Ho Chi Minh City.
-- Introduced the **Fresher Tech Camp** — a structured talent development initiative in its 4th consecutive year, providing paid internships and full-time promotion pathways.
+### 2.3. Session 2: Getting Started with Amazon EC2 — Speaker: Nguyễn Thành Huy
+- **Infrastructure Architecture & Instance Naming Conventions:**
+  - Deployed across **Regions** (optimizing latency, compliance, and cost) and **Availability Zones (AZs)** (isolating physical failures in Multi-AZ setups).
+  - Decoding instance types (e.g., `c7gn.2xlarge`): `c` (Compute family), `7` (7th generation), `g` (Graviton processor), `n` (network optimized), `2xlarge` (instance size), spanning 6 core instance families tailored to different workloads.
+- **Comparison of 4 EC2 Pricing Models:**
 
-### 3.2. Mentimeter AI Demand Survey
-Attendees participated in an interactive poll regarding their primary daily AI needs:
-- Top keyword selections included: **Coding, Research, Task Automation, Debugging, GenAI, Continuous Learning**.
-- This transitioned into the technical discussion: how to architect customized, production-ready AI agents tailored for real enterprise workflows.
+| Pricing Model | Key Characteristics & Savings | Ideal Use Cases |
+|---|---|---|
+| **On-Demand** | Maximum flexibility, pay by second/hour, no commitment, highest unit price | New applications, unpredictable spiky traffic, or mission-critical workloads |
+| **Spot Instances** | Leverages spare AWS capacity, **up to 90% discount**, subject to reclamation with a 2-minute warning | Fault-tolerant/interruptible workloads, batch jobs, testing, **CI/CD pipelines** |
+| **Savings Plans & Reserved Instances** | 1-to-3-year commitment, saving **66%–75%** over On-Demand | Steady-state, predictable production workloads |
 
-![Audience participating in the survey and minigame](/images/4-EventParticipated/4.2-Event2/lucky-draw-minigame.jpg)
+- **EC2 Networking & Security:**
+  - **Security Groups (SG):** Virtual *Stateful* firewalls supporting *Allow* rules only, configured in tiers (Web Servers in Public Subnets allow ports 80/443; RDS in Private Subnets allows port 3306 exclusively from the Web Server's SG).
+  - **IP Addressing:** Differentiating **Private IP** (internal VPC traffic), **Public IP** (changes upon stop/start), and **Elastic IP** (static public IPv4 — billed by AWS since February 2024).
+- **Storage & Recovery Trio (EBS – AMI – Snapshot):**
+  - **EBS:** AZ-bound virtual block storage (prefer **gp3** over gp2 for cost-performance; supports AES-256 encryption, Multi-Attach, Elastic Volumes).
+  - **AMI:** Pre-packaged OS and application templates (Public, Marketplace, Private, Shared) for consistent instance provisioning.
+  - **Snapshot:** Incremental EBS backups stored on Amazon S3, supporting cross-region Disaster Recovery.
+- **Enterprise Perspective (Anh Khiêm – DevOps Engineer):** Higher-level services like EKS and Elastic Beanstalk run on EC2 under the hood. In production enterprises, sourcing AMIs via AWS Marketplace consolidates third-party software billing (such as MongoDB) into a single AWS invoice, while pairing **Golden AMIs** with **Auto Scaling Groups** ensures rapid, standardized scaling.
 
----
+### 2.4. Session 3: Infrastructure as Code with Terraform — Speaker: Thái Duy
+- **Limitations of Manual Console Operations (ClickOps):** Error-prone multi-step setups, lack of version control and audit trails, slow scalability, and **Configuration Drift** over time.
+- **Declarative Paradigm with HCL:** Engineers declare the desired infrastructure state (*what* to build), while resource ordering (*how* to build), **State Management**, **Dependency Graphs**, and **Parallelism** are handled automatically by the Terraform Engine across multiple cloud providers.
+- **4-Step Workflow & HCL Structure:**
+  - Standard lifecycle: `terraform init` (download Providers) ➔ `terraform plan` (dry-run comparing manifest, state file, and live cloud) ➔ `terraform apply` (provision resources) ➔ `terraform destroy` (tear down infrastructure).
+  - 7 core HCL blocks: `terraform`, `provider`, `resource`, `variable`, `locals`, `data`, `output`.
+- **Lessons from Live Demo & Q&A:** While provisioning a full stack (VPC, Internet Gateway, Subnets, Route Tables, Security Groups, EC2, and S3), two real-world failure modes between `plan` and `apply` stood out: (1) Missing IAM User permissions allowing `plan` to pass while `apply` fails; (2) Manual Console edits made between `plan` and `apply` causing State file drift and resource conflicts.
 
-## 4. Session 3: Technical Deep-Dive — Building a Production Triage Bot & Coding Agent on Slack
-
-- **Speaker:** Mr. **Bui Nhat Truong** — Technical Leader at CMC Global (Australia Market), Head of Digital Transformation at Son Kim Group.
-
-![Mr. Truong presenting Triage Bot from idea to production](/images/4-EventParticipated/4.2-Event2/speaker-truong-intro.jpg)
-
-### 4.1. Business Problem & Operational Context
-- CMC Global's engineering teams are based in Vietnam, while client and business teams operate in Australia across a **3–4 hour timezone difference**.
-- When Australian stakeholders report urgent bugs early in their morning, Vietnamese engineers are not yet online.
-- **Objective:** Construct an autonomous **Triage Bot** on Slack capable of gathering detailed incident context from stakeholders, cross-referencing monitoring signals (AWS CloudWatch, Datadog, Sumo Logic), and generating structured triage summaries ready for engineers by 8:30 AM.
-
-### 4.2. "The Full Picture" Architectural Breakdown
-
-Mr. Truong delivered a comprehensive walk-through of the **Market Slack Bot** architecture, powered by the **Claude Code / Clawbot Harness Tool**:
-
-![The Full Picture Architecture Diagram of Market Slack Bot](/images/4-EventParticipated/4.2-Event2/bot-architecture-diagram.jpg)
-
-#### Core Architectural Components Breakdown:
-1. **The Soul Layer (SOUL.md — inspired by OpenClaw):**
-   - Decoupled from core agent logic to define: *Persona (friendly, professional), Scope (permitted vs. restricted actions), and Communication Tone*.
-   - Enables orchestrating distinct specialized sub-agents (Developer, Tester, Reviewer, Jira Updater) within a single request cycle without role collision.
-2. **Slack Socket Mode:**
-   - Establishes persistent outbound WebSocket communication, **eliminating the need for public IP addresses or inbound firewall openings**, significantly reducing attack surfaces.
-3. **Response Gate (Message Filter & Cost-Aware Routing):**
-   - Evaluates whether incoming channel messages require action or silence (preventing unwanted banter replies).
-   - **FinOps Optimization:** Routes straightforward queries to lightweight models such as **Claude Haiku** (~$0.25–$1.00/1M tokens) instead of costlier models like **Sonnet/Opus** ($3.00–$15.00/1M tokens).
-4. **Thread-Level Memory Management:**
-   - Persists conversation context per Slack thread in a database. At each invocation turn, the bot fetches and refines state rather than appending raw unbounded text strings, preventing context window saturation.
-5. **Resilient Scheduling Engine ("A schedule had to survive a restart"):**
-   - The bot handles recurring automated tasks, such as reminding engineers about pending Pull Requests across 8 repositories.
-   - Because ephemeral containers frequently redeploy and purge OS cron states, schedule configurations are stored in a database and reloaded via an Internal API upon each boot.
-6. **Guardrails & Protective Hooks:**
-   - Pre- and post-execution hooks (bash scripts) validate all agent outputs, mitigating hallucinations, data loss, or secret key exposure.
-
-| Response Gate: Knowing when to stay quiet | Scheduler surviving container restarts |
-| :---: | :---: |
-| ![Response Gate](/images/4-EventParticipated/4.2-Event2/bot-response-gate.jpg) | ![Bot Scheduler](/images/4-EventParticipated/4.2-Event2/bot-scheduler.jpg) |
-
-
-### 4.3. Live Slack Production Demo
-Mr. Truong demonstrated the bot's workflow through real-time multi-account testing:
-- **Scenario 1 (Autonomous Follow-up):** A stakeholder requests a 1-minute pause → Exactly 60 seconds later, the bot pings to resume information gathering.
-- **Scenario 2 (Cloudflare 500 Incident Triage):** A user reports a service outage → The bot systematically clarifies error codes, categorizes incident severity, and posts an incident summary to #market-triage.
-- **Scenario 3 (Automated Jira Dispatch):** A stakeholder provides a CSV file of UUIDs requiring investigation → The bot confirms with an engineer and automatically invokes Jira APIs to generate a fully formatted ticket with the CSV attached.
-
-![Live Slack Bot Demo screen capturing triage flow](/images/4-EventParticipated/4.2-Event2/slack-demo-triage.jpg)
+### 2.5. Session 4: Forward Deployed Engineer (FDE) & Real-World AI Products — Speaker: Anh Trần Kiệt (Re:AI)
+- **The Rise of the FDE Role:** Originating at Palantir (2007) and popularized by OpenAI and Anthropic, an FDE is a "frontline" AI engineer working directly with enterprise clients to turn AI capabilities into solutions for real commercial problems.
+- **5 Competency Pillars of an FDE:**
+  1. **Software Engineering** (solid core engineering fundamentals).
+  2. **AI Engineering** (LLM, RAG, MCP, Memory, Context Engineering).
+  3. **AI Solution Architecture** (reliable deployment and handling edge cases).
+  4. **Domain Knowledge** (understanding industry workflows and PII compliance in banking/healthcare).
+  5. **Solution Architecture** (advising on end-to-end technical roadmaps).
+- **Case Study & Live Demo — Banking AI Contact Center:**
+  - **Problem & Impact:** Solved HR bottlenecks in screening thousands of monthly CVs alongside inbound/outbound call center workflows (identity verification for card locking, transaction inquiries). A Proof-of-Concept across **800 calls** achieved a **93%** intent recognition and resolution accuracy.
+  - **Technical Architecture:** Cascade pipeline (**Speech-to-Text ➔ LLM via Amazon Bedrock ➔ Text-to-Speech**) integrated with bank-grade AWS security and infrastructure: on-premise or Private Cloud deployment, Multi-AZ High Availability, parallel GPU inference, Private VPC networking, KMS encryption, automated key rotation via Secrets Manager, and threat monitoring with GuardDuty/CloudTrail.
+  - **AI Guardrails & Post-Call Pipeline (Q&A):** Mitigated **Prompt Injection** by isolating System Prompts from user input via structured tags, filtering malicious inputs with **Guardrails**, and validating outputs with a secondary LLM before audio synthesis; followed by post-call audio/video archiving, transcription, structured field extraction, and automated candidate scoring.
 
 ---
 
-## 5. Session 4: Q&A Panel & Hands-on Minigame
+## 3. Key Takeaways
 
-### 5.1. Highlighted Technical Inquiries
+1. **Proactivity Unlocks Opportunities:** Self-study only creates real value when paired with stepping up to share knowledge, ask thoughtful questions, and demonstrate capability to peers and recruiters.
+2. **Start from the Root Cause, Not the Hype:** Great engineers do not adopt technology merely because it is trending; they listen to users in business terms, diagnose the root cause, and select the simplest, most cost-effective solution.
+3. **Fundamentals and Communication Remain Core:** Every advanced AI system still relies on foundational networking, security (CIA, Least Privilege), compute (EC2), infrastructure automation (Terraform), and human communication.
+4. **Confidence in Vietnamese Engineering Talent:** Combining solid university fundamentals with disciplined hands-on practice empowers Vietnamese students and engineers to build globally competitive products.
+
+---
+
+## 4. Action Plan
+
+1. **Participate Actively in Community Study Tracks:** Complete daily micro-learning goals within the club's specialized track and volunteer for weekend presentations to strengthen structured communication.
+2. **Practice Hands-On AWS & Terraform Provisioning:** Build a foundational VPC architecture (Public/Private Subnets, EC2, Security Groups) and codify the entire stack in Terraform to master the `init - plan - apply - destroy` workflow.
+3. **Build and Share a Practical Proof-of-Concept (PoC):** Identify a real-world problem in study or daily life, design a Cloud + AI/LLM solution, deploy a working PoC on AWS, measure its impact, and share the results with the community or on LinkedIn for feedback.
+
+---
+
+## 5. Event Experience & Conclusion
 
 {{< rawhtml >}}
 <div class="qa-card">
   <div class="qa-header">
-    Question 1: Enterprise Project Context
-  </div>
-  <div class="qa-question">
-    <strong>Question:</strong> How does the bot acquire enterprise project context and internal policies?
+    Reflection on NextGen Builders
   </div>
   <div class="qa-answer">
-    <strong>Speaker (Mr. Truong):</strong> Via <strong>Model Context Protocol (MCP)</strong> integrated with internal Confluence documentation, ensuring triage decisions align with standard corporate operating procedures automatically.
-  </div>
-</div>
-
-<div class="qa-card">
-  <div class="qa-header">
-    Question 2: Preventing LLM Hallucinations
-  </div>
-  <div class="qa-question">
-    <strong>Question:</strong> How to prevent AI hallucinations from misrouting emergency channel messages?
-  </div>
-  <div class="qa-answer">
-    <strong>Speaker (Mr. Truong):</strong> Maintain a dual design: <strong>deterministic rules (channel mappings, credentials) are strictly hard-coded in configuration files</strong>, while natural language reasoning is delegated to the LLM.
-  </div>
-</div>
-
-<div class="qa-card">
-  <div class="qa-header">
-    Question 3: Secure Command Execution
-  </div>
-  <div class="qa-question">
-    <strong>Question:</strong> How to manage permissions and safety when the bot has rights to execute commands?
-  </div>
-  <div class="qa-answer">
-    <strong>Speaker (Mr. Truong):</strong> Enforce the Principle of Least Privilege, execute agents within isolated sandbox containers, and employ strict hook validators on all inputs and outputs.
+    Attending <strong>NextGen Builders</strong> gave me a cohesive end-to-end perspective spanning foundational cloud security and infrastructure (Security, EC2, Terraform) to production enterprise AI applications (AI Contact Center and the Forward Deployed Engineer role). Beyond strengthening my technical foundation, the event inspired a proactive learning mindset and clarified my career roadmap in Cloud and AI engineering.
   </div>
 </div>
 {{< /rawhtml >}}
-
-### 5.2. Hands-on Minigame: Structuring SOUL.md
-Participants drafted specifications for agent behavior. Mr. Truong presented the standard template for enterprise AI agents:
-```yaml
-name: TriageBot
-role: Senior Incident Triage & Support Specialist
-default_model: claude-3-haiku
-tone_and_style:
-  internal_engineers: concise, technical, direct, structured
-  external_stakeholders: empathetic, polite, non-technical, clarifying
-skills:
-  - confluence_search
-  - jira_ticket_creator
-  - log_query_cloudwatch
-anti_patterns:
-  - Do not expose stack traces or raw database queries to stakeholders.
-  - Never execute destructive commands without human confirmation.
-out_of_scope:
-  - Financial questions, salary inquiries, contract terms.
-```
-
----
-
-## 6. Personal Takeaways & Practical Applications to EduMedia AI
-
-Attending this kick-off provided concrete technical enhancements directly applicable to my **EduMedia AI** internship project:
-
-1. **Adopting the Soul & Scope Paradigm in Multi-Modal Pipelines:**
-   - In the EduMedia AI system, I will reinforce role boundaries: the Ingest Lambda (`agentsys-ingest`) focuses solely on feature extraction; the API Lambda (`agentsys-api`) handles user routing; and Amazon Bedrock operates with well-scoped system prompts.
-2. **FinOps Awareness & Model Routing:**
-   - The Response Gate architecture reinforces my strategy of pairing **Amazon Titan Embeddings V2 (256-dimension)** with **Nova Lite** for general catalog search, achieving near-zero idle and inference costs.
-3. **Cultivating Engineering Resilience:**
-   - Embracing Mr. Hung's guidance on hands-on rigor, persistent debugging on live AWS environments, and the long-term value of teamwork.
-
----
-
-**Related Content:** [4.1. Event 1: AWS Community Day (August 2026)](../4.1-event1/) · [2. Proposal](../../2-proposal/) · [5. Workshop](../../5-workshop/)
